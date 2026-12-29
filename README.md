@@ -45,10 +45,9 @@ An interactive browser-based cricket game built with **HTML5**, **CSS3**, and **
 
 ## 🖥️ Run Locally
 ```bash
-git clone [https://github.com/siddharthjohare/02-bat-ball-game-js.git](https://github.com/siddharthjohare/02-bat-ball-game-js.git)
+git clone https://github.com/siddharthjohare/02-bat-ball-game-js.git
 cd 02-bat-ball-game-js
 ```
-Open `index.html` in your browser (or use the **Live Server** extension in VS Code).
 
 ---
 
